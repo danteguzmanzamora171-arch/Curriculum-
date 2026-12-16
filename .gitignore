@@ -3,3 +3,4 @@
 /database/*.sqlite
 /storage/logs/*.log
 /bootstrap/cache/*.php
+/CV-Digital-Docker.zip

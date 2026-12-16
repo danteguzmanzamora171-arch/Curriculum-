@@ -1,0 +1,320 @@
+{
+    "martin":  {
+                   "nombre":  "Martín Vásquez Peñaloza",
+                   "foto":  "/photos/martin.webp",
+                   "descripcion":  "Estudiante de Ingeniería Civil Informática",
+                   "formacion":  "Enseñanza Media Completa\nMovilizadores Portuarios \n\nEnseñanza Superior \nCursando Segundo año de Ingeniería Civil Informática \nUniversidad de Playa Ancha",
+                   "informacion_personal":  "Mi nombre es Martin Vasquez. \nSoy bastante \nBueno aprendiendo cosas nuevas\nTengo facilidad en crear nuevas relaciones \nAprendo rapido\nAcostumbrado a trabajar bajo presion",
+                   "cursos":  [
+                                  {
+                                      "titulo":  "Introducción a la Ingeniería",
+                                      "descripcion":  null
+                                  },
+                                  {
+                                      "titulo":  "Empleo de TIC para la Vida Académica",
+                                      "descripcion":  null
+                                  },
+                                  {
+                                      "titulo":  "Segunda Lengua (Nivel Elemental)",
+                                      "descripcion":  null
+                                  },
+                                  {
+                                      "titulo":  "Programación Inicial",
+                                      "descripcion":  null
+                                  },
+                                  {
+                                      "titulo":  "Álgebra",
+                                      "descripcion":  null
+                                  },
+                                  {
+                                      "titulo":  "Taller de Álgebra",
+                                      "descripcion":  null
+                                  },
+                                  {
+                                      "titulo":  "Tecnologías Web",
+                                      "descripcion":  null
+                                  },
+                                  {
+                                      "titulo":  "Habilidades Comunicativas para la Expresión Oral y Escrita I",
+                                      "descripcion":  null
+                                  },
+                                  {
+                                      "titulo":  "Segunda Lengua (Nivel Básico)",
+                                      "descripcion":  null
+                                  },
+                                  {
+                                      "titulo":  "Programación Avanzada",
+                                      "descripcion":  null
+                                  },
+                                  {
+                                      "titulo":  "Álgebra Lineal",
+                                      "descripcion":  null
+                                  },
+                                  {
+                                      "titulo":  "Cálculo Diferencial",
+                                      "descripcion":  null
+                                  },
+                                  {
+                                      "titulo":  "Taller de Cálculo Diferencial",
+                                      "descripcion":  null
+                                  },
+                                  {
+                                      "titulo":  "Programación Estructurada",
+                                      "descripcion":  null
+                                  },
+                                  {
+                                      "titulo":  "Habilidades Comunicativas para la Expresión Oral y Escrita II",
+                                      "descripcion":  null
+                                  },
+                                  {
+                                      "titulo":  "Segunda Lengua (Nivel Intermedio 1)",
+                                      "descripcion":  null
+                                  },
+                                  {
+                                      "titulo":  "Física General Mecánica",
+                                      "descripcion":  null
+                                  },
+                                  {
+                                      "titulo":  "Cálculo Integral",
+                                      "descripcion":  null
+                                  },
+                                  {
+                                      "titulo":  "Orientación a Objetos",
+                                      "descripcion":  null
+                                  },
+                                  {
+                                      "titulo":  "Estructura de Datos",
+                                      "descripcion":  null
+                                  },
+                                  {
+                                      "titulo":  "Segunda Lengua (Nivel Intermedio 2) (Cursando)",
+                                      "descripcion":  null
+                                  },
+                                  {
+                                      "titulo":  "Medio Ambiente y Sustentabilidad (Cursando)",
+                                      "descripcion":  null
+                                  },
+                                  {
+                                      "titulo":  "Electromagnetismo (Cursando)",
+                                      "descripcion":  null
+                                  },
+                                  {
+                                      "titulo":  "Cálculo Multivariante (Cursando)",
+                                      "descripcion":  null
+                                  },
+                                  {
+                                      "titulo":  "Programación Web (Cursando)",
+                                      "descripcion":  null
+                                  },
+                                  {
+                                      "titulo":  "Análisis y Diseño de Software (Cursando)",
+                                      "descripcion":  null
+                                  }
+                              ],
+                   "habilidades":  [
+                                       {
+                                           "titulo":  "PHP",
+                                           "descripcion":  "Lenguaje de programación de pagina web"
+                                       },
+                                       {
+                                           "titulo":  "java",
+                                           "descripcion":  "Lenguaje de programación para crear programas"
+                                       },
+                                       {
+                                           "titulo":  "JavaScript",
+                                           "descripcion":  "Lenguaje para crear páginas web interactivas"
+                                       },
+                                       {
+                                           "titulo":  "Python",
+                                           "descripcion":  "Lenguaje para automatizar tareas"
+                                       },
+                                       {
+                                           "titulo":  "C",
+                                           "descripcion":  "Lenguaje para programar sistemas"
+                                       },
+                                       {
+                                           "titulo":  "ChatGPT",
+                                           "descripcion":  "Apoyo para resolver dudas de programación y detectar errores en el código."
+                                       },
+                                       {
+                                           "titulo":  "Claude",
+                                           "descripcion":  "Asistente de IA para revisar código y redactar documentación técnica."
+                                       }
+                                   ],
+                   "experiencias":  [
+                                        {
+                                            "titulo":  "Ninguna Relacionada con la Informatica",
+                                            "descripcion":  null
+                                        }
+                                    ],
+                   "proyectos":  [
+                                     {
+                                         "titulo":  "Rifa de premios",
+                                         "descripcion":  "https://github.com/MckayZinho/Prueba_2_PHP_MartinVasquez"
+                                     },
+                                     {
+                                         "titulo":  "Sistema de reserva de sala en JAVA",
+                                         "descripcion":  "https://github.com/MckayZinho/Sistema-de-reserva-de-salas-en-java"
+                                     }
+                                 ]
+               },
+    "dante":  {
+                  "nombre":  "Dante Guzmán Zamora",
+                  "foto":  "/photos/dante.webp",
+                  "descripcion":  "Estudiante de Ingeniería Civil Informática.",
+                  "formacion":  "Enseñanza Media Completa\nLiceo Bicentenario de Zapallar \nEnseñanza nivel superior :\nCursando segundo año de ingeniería civil informática \nuniversidad de playa ancha",
+                  "informacion_personal":  "Nombre completo: Dante Guzmán Zamora\nEstoy acostumbrado a trabajar bajo presión\nAmigable \nBuen trabajo en equipo\nProfesional",
+                  "cursos":  [
+                                 {
+                                     "titulo":  "Programación Web (Cursando)",
+                                     "descripcion":  "Se usa para"
+                                 },
+                                 {
+                                     "titulo":  "Tecnologías Web",
+                                     "descripcion":  "dwadawdawdaw"
+                                 },
+                                 {
+                                     "titulo":  "Análisis y Diseño de Software (Cursando)",
+                                     "descripcion":  "dwadwdawdwa"
+                                 },
+                                 {
+                                     "titulo":  "Introducción a la Ingeniería",
+                                     "descripcion":  null
+                                 },
+                                 {
+                                     "titulo":  "Empleo de TIC para la Vida Académica",
+                                     "descripcion":  null
+                                 },
+                                 {
+                                     "titulo":  "Segunda Lengua (Nivel Elemental)",
+                                     "descripcion":  null
+                                 },
+                                 {
+                                     "titulo":  "Programación Inicial",
+                                     "descripcion":  null
+                                 },
+                                 {
+                                     "titulo":  "Álgebra",
+                                     "descripcion":  null
+                                 },
+                                 {
+                                     "titulo":  "Taller de Álgebra",
+                                     "descripcion":  null
+                                 },
+                                 {
+                                     "titulo":  "Habilidades Comunicativas para la Expresión Oral y Escrita I",
+                                     "descripcion":  null
+                                 },
+                                 {
+                                     "titulo":  "Segunda Lengua (Nivel Básico)",
+                                     "descripcion":  null
+                                 },
+                                 {
+                                     "titulo":  "Programación Avanzada",
+                                     "descripcion":  null
+                                 },
+                                 {
+                                     "titulo":  "Álgebra Lineal",
+                                     "descripcion":  null
+                                 },
+                                 {
+                                     "titulo":  "Cálculo Diferencial",
+                                     "descripcion":  null
+                                 },
+                                 {
+                                     "titulo":  "Taller de Cálculo Diferencial",
+                                     "descripcion":  null
+                                 },
+                                 {
+                                     "titulo":  "Programación Estructurada",
+                                     "descripcion":  null
+                                 },
+                                 {
+                                     "titulo":  "Habilidades Comunicativas para la Expresión Oral y Escrita II",
+                                     "descripcion":  null
+                                 },
+                                 {
+                                     "titulo":  "Física General Mecánica",
+                                     "descripcion":  null
+                                 },
+                                 {
+                                     "titulo":  "Cálculo Integral",
+                                     "descripcion":  null
+                                 },
+                                 {
+                                     "titulo":  "Orientación a Objetos",
+                                     "descripcion":  null
+                                 },
+                                 {
+                                     "titulo":  "Estructura de Datos",
+                                     "descripcion":  null
+                                 },
+                                 {
+                                     "titulo":  "Segunda Lengua (Nivel Intermedio 2) (Cursando)",
+                                     "descripcion":  null
+                                 },
+                                 {
+                                     "titulo":  "Medio Ambiente y Sustentabilidad (Cursando)",
+                                     "descripcion":  null
+                                 },
+                                 {
+                                     "titulo":  "Electromagnetismo (Cursando)",
+                                     "descripcion":  null
+                                 },
+                                 {
+                                     "titulo":  "Cálculo Multivariante (Cursando)",
+                                     "descripcion":  null
+                                 }
+                             ],
+                  "habilidades":  [
+                                      {
+                                          "titulo":  "PHP",
+                                          "descripcion":  "Lenguaje de programación de pagina web"
+                                      },
+                                      {
+                                          "titulo":  "java",
+                                          "descripcion":  "Lenguaje de programación para crear programas"
+                                      },
+                                      {
+                                          "titulo":  "JavaScript",
+                                          "descripcion":  "Lenguaje para crear páginas web interactivas"
+                                      },
+                                      {
+                                          "titulo":  "Python",
+                                          "descripcion":  "Lenguaje para automatizar tareas"
+                                      },
+                                      {
+                                          "titulo":  "C",
+                                          "descripcion":  "Lenguaje para programar sistemas"
+                                      },
+                                      {
+                                          "titulo":  "ChatGPT",
+                                          "descripcion":  "Apoyo para resolver dudas de programación y detectar errores en el código."
+                                      },
+                                      {
+                                          "titulo":  "Claude",
+                                          "descripcion":  "Asistente de IA para revisar código y redactar documentación técnica."
+                                      }
+                                  ],
+                  "experiencias":  [
+                                       {
+                                           "titulo":  "Ninguna Relacionada con la informatica",
+                                           "descripcion":  null
+                                       }
+                                   ],
+                  "proyectos":  [
+                                    {
+                                        "titulo":  "Rifa de premios",
+                                        "descripcion":  "https://github.com/danteguzmanzamora171-arch/rifa_upla_laravel"
+                                    },
+                                    {
+                                        "titulo":  "Tendy",
+                                        "descripcion":  "Es una pagina web relacionada con la venta de ropa y productos tendencia"
+                                    },
+                                    {
+                                        "titulo":  "Registro de sala en JAVA",
+                                        "descripcion":  "https://github.com/MckayZinho/Sistema-de-reserva-de-salas-en-java"
+                                    }
+                                ]
+              }
+}
